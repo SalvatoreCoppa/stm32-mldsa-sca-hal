@@ -1,0 +1,29 @@
+# Build artifacts (STM32CubeIDE / GCC)
+Debug/
+Release/
+*.elf
+*.map
+*.bin
+*.hex
+*.su
+*.cyclo
+*.o
+*.d
+*.a
+*.list
+
+# IDE local settings
+.settings/
+
+# Python & Validation environment
+**/__pycache__/
+*.py[cod]
+**/.venv/
+
+# Validation outputs 
+validation/rainbow/results/*
+!validation/rainbow/results/*.pdf
+
+# Proprietary vendor libraries 
+Core/CryptoLib/
+Middlewares/ST/STM32_Cryptographic/

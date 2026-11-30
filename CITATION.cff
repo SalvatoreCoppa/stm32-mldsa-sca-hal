@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its TVLA validation framework in your research, please cite it as below."
+type: software
+title: "stm32-mldsa-sca-hal: First-Order Side-Channel Protected ML-DSA Library for ARM Cortex-M4"
+authors:
+  - family-names: "Coppa"
+    given-names: "Salvatore"
+    email: "salvatorecoppa2002@gmail.com"
+    orcid: "https://orcid.org/0009-0007-7528-5505"
+repository-code: "https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal"
+version: "2.0.0"
+date-released: "2026-11-30"
+license: MIT
+keywords:
+  - post-quantum cryptography
+  - ML-DSA
+  - FIPS 204
+  - side-channel analysis
+  - TVLA
+  - masking
+  - shuffling
+  - pre-masked keys
+  - ARM Cortex-M4
+  - STM32
