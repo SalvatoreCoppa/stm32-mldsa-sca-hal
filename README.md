@@ -1,5 +1,7 @@
 # stm32-mldsa-sca-hal
 
+[![DOI](https://zenodo.org/badge/github/1482621892.svg)](https://doi.org/10.5281/zenodo.24797476)
+
 Side-Channel Analysis (SCA) resilient C library for **FIPS 204 ML-DSA** on **ARM Cortex-M4** (STM32G4), built on top of `mldsa-native` with a hardware-anchored entropy HAL.
 
 ## Overview
