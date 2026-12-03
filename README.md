@@ -107,3 +107,15 @@ python tvla_rainbow_keysetup.py --traces 200 --seed 42 --chunk 25 --workers 6
 - Third-party components (`third_party/mldsa-native/`, `Drivers/`) retain their respective original open-source licenses.
 - STMicroelectronics `X-CUBE-CRYPTOLIB` (CMOX) v5.0.0 is proprietary software governed by the STMicroelectronics SLA and is not redistributed in this repository.
 - If you use this repository in academic work, please cite it using the metadata in `CITATION.cff`.
+
+```bibtex
+@software{coppa2026_mldsa_sca,
+  author  = {Coppa, Salvatore},
+  title   = {{stm32-mldsa-sca-hal}: First-Order Side-Channel Protected ML-DSA on ARM Cortex-M4},
+  version = {2.0.0},
+  month   = dec,
+  year    = {2026},
+  publisher = {Zenodo},
+  doi     = {10.5281/zenodo.24797477},
+  url     = {[https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal](https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal)}
+}
