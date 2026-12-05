@@ -117,5 +117,5 @@ python tvla_rainbow_keysetup.py --traces 200 --seed 42 --chunk 25 --workers 6
   year    = {2026},
   publisher = {Zenodo},
   doi     = {10.5281/zenodo.24797477},
-  url     = {[https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal](https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal)}
+  url     = {https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal}
 }
