@@ -1,8 +1,10 @@
 /*
  * Copyright (c) The mldsa-native project authors
  * SPDX-License-Identifier: Apache-2.0 OR ISC OR MIT
+ *
+ * Modified for stm32-mldsa-sca-hal: added MLD_SCA_MASKING_ORDER and MLD_SCA_SHUFFLING
+ *
  */
-
 /* References
  * ==========
  *
