@@ -8,8 +8,8 @@ authors:
     email: "salvatorecoppa2002@gmail.com"
     orcid: "https://orcid.org/0009-0007-7528-5505"
 repository-code: "https://github.com/SalvatoreCoppa/stm32-mldsa-sca-hal"
-version: "2.0.0"
-date-released: "2026-12-03"
+version: "2.0.1"
+date-released: "2026-12-05"
 license: MIT
 keywords:
   - post-quantum cryptography
