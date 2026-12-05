@@ -1,8 +1,11 @@
 /*
  * Copyright (c) The mldsa-native project authors
  * SPDX-License-Identifier: Apache-2.0 OR ISC OR MIT
+ *
+ * Modified for stm32-mldsa-sca-hal: added conditional Level 1 SCA hooks
+ * (MLD_SCA_MASKING_ORDER) in mld_compute_pack_z() and
+ * mld_attempt_signature_generation().
  */
-
 /* References
  * ==========
  *
