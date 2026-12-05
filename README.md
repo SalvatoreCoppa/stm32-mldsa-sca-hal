@@ -23,7 +23,7 @@ stm32-mldsa-sca-hal/
 │   ├── inc/                    # Public headers (mld_sca.h)
 │   ├── src/                    # Level 1 (mld_sca.c, -O0 isolated) & Level 2 (mld_sca_sign.c)
 │   └── hal/stm32g4/            # STM32G4 TRNG + AES-256 CTR-DRBG HAL
-├── third_party/mldsa-native/   # Reference FIPS 204 ML-DSA C99 codebase
+├── third_party/mldsa-native/   # Reference FIPS 204 ML-DSA C codebase
 ├── Core/                       # STM32CubeIDE application, DWT & stack-painting profiling
 ├── Drivers/                    # STM32G4 HAL & CMSIS drivers
 ├── Middlewares/ST/             # Place ST X-CUBE-CRYPTOLIB here (not distributed)
